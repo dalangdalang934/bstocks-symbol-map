@@ -1,0 +1,14 @@
+{
+  "name": "bstocks-symbol-map",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON dataset & lookup library mapping 105 tokenized US equities (bStocks) to underlying US tickers (NVDA, TSLA, QQQ, SPY, etc.) and perpetual contract symbols.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": { ".": "./src/index.mjs" },
+  "keywords": ["tokenized-stocks", "rwa", "bstocks", "us-equities", "nvda", "qqq", "perpetual-futures", "ticker-map"],
+  "homepage": "https://holdwins.com/en/stock-lookup/",
+  "repository": { "type": "git", "url": "https://github.com/dalangdalang934/bstocks-symbol-map.git" },
+  "author": "HoldWins (https://holdwins.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" }
+}

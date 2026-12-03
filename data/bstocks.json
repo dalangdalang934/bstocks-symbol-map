@@ -1,0 +1,851 @@
+{
+ "retrievedAt": "2026-11-10T15:07:57.071Z",
+ "sources": {
+  "products": "https://www.binance.com/bapi/asset/v2/public/asset-service/product/get-products?includeEtf=true",
+  "futures": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+  "klines": "https://api.binance.com/api/v3/klines"
+ },
+ "count": 105,
+ "items": [
+  {
+   "ticker": "SNDK",
+   "symbol": "SNDKB",
+   "name": "SanDisk",
+   "firstTrade": "2026-06-11",
+   "perp": "SNDKUSDT",
+   "perpListed": "2026-04-07"
+  },
+  {
+   "ticker": "NVDA",
+   "symbol": "NVDAB",
+   "name": "NVIDIA",
+   "firstTrade": "2026-06-11",
+   "perp": "NVDAUSDT",
+   "perpListed": "2026-03-26"
+  },
+  {
+   "ticker": "SOXL",
+   "symbol": "SOXLB",
+   "name": "Semicon Bull 3X ETF",
+   "firstTrade": "2026-07-07",
+   "perp": "SOXLUSDT",
+   "perpListed": "2026-05-15"
+  },
+  {
+   "ticker": "SPCX",
+   "symbol": "SPCXB",
+   "name": "SpaceX",
+   "firstTrade": "2026-06-12",
+   "perp": "SPCXUSDT",
+   "perpListed": "2026-05-21"
+  },
+  {
+   "ticker": "MU",
+   "symbol": "MUB",
+   "name": "Micron Technology",
+   "firstTrade": "2026-06-11",
+   "perp": "MUUSDT",
+   "perpListed": "2026-04-07"
+  },
+  {
+   "ticker": "CRCL",
+   "symbol": "CRCLB",
+   "name": "Circle Internet Group",
+   "firstTrade": "2026-06-11",
+   "perp": "CRCLUSDT",
+   "perpListed": "2026-02-09"
+  },
+  {
+   "ticker": "SKHY",
+   "symbol": "SKHYB",
+   "name": "SK Hynix",
+   "firstTrade": "2026-07-13",
+   "perp": "SKHYUSDT",
+   "perpListed": "2026-07-10"
+  },
+  {
+   "ticker": "QQQ",
+   "symbol": "QQQB",
+   "name": "Invesco QQQ Trust",
+   "firstTrade": "2026-06-30",
+   "perp": "QQQUSDT",
+   "perpListed": "2026-04-06"
+  },
+  {
+   "ticker": "MSTR",
+   "symbol": "MSTRB",
+   "name": "Strategy",
+   "firstTrade": "2026-06-23",
+   "perp": "MSTRUSDT",
+   "perpListed": "2026-02-09"
+  },
+  {
+   "ticker": "GOOGL",
+   "symbol": "GOOGLB",
+   "name": "Alphabet",
+   "firstTrade": "2026-07-07",
+   "perp": "GOOGLUSDT",
+   "perpListed": "2026-03-26"
+  },
+  {
+   "ticker": "INTC",
+   "symbol": "INTCB",
+   "name": "Intel",
+   "firstTrade": "2026-06-23",
+   "perp": "INTCUSDT",
+   "perpListed": "2026-02-02"
+  },
+  {
+   "ticker": "SOXS",
+   "symbol": "SOXSB",
+   "name": "Direxion Semiconductor Bear 3X ETF",
+   "firstTrade": "2026-07-29",
+   "perp": "SOXSUSDT",
+   "perpListed": "2026-07-16"
+  },
+  {
+   "ticker": "TQQQ",
+   "symbol": "TQQQB",
+   "name": "ProShares UltraPro QQQ",
+   "firstTrade": "2026-07-22",
+   "perp": "TQQQUSDT",
+   "perpListed": "2026-06-29"
+  },
+  {
+   "ticker": "KORU",
+   "symbol": "KORUB",
+   "name": "South Korea Bull 3X ETF",
+   "firstTrade": "2026-07-22",
+   "perp": "KORUUSDT",
+   "perpListed": "2026-06-22"
+  },
+  {
+   "ticker": "SNXX",
+   "symbol": "SNXXB",
+   "name": "Tradr 2X Long SNDK ETF",
+   "firstTrade": "2026-07-22",
+   "perp": "SNXXUSDT",
+   "perpListed": "2026-07-09"
+  },
+  {
+   "ticker": "TSLA",
+   "symbol": "TSLAB",
+   "name": "Tesla",
+   "firstTrade": "2026-06-11",
+   "perp": "TSLAUSDT",
+   "perpListed": "2026-01-28"
+  },
+  {
+   "ticker": "BE",
+   "symbol": "BEB",
+   "name": "Bloom Energy",
+   "firstTrade": "2026-07-29",
+   "perp": "BEUSDT",
+   "perpListed": "2026-05-26"
+  },
+  {
+   "ticker": "BNC",
+   "symbol": "BNCB",
+   "name": "BNB Standard Corporation",
+   "firstTrade": "2026-09-14",
+   "perp": "BNCUSDT",
+   "perpListed": "2026-07-09"
+  },
+  {
+   "ticker": "AMD",
+   "symbol": "AMDB",
+   "name": "Advanced Micro Devices",
+   "firstTrade": "2026-06-23",
+   "perp": "AMDUSDT",
+   "perpListed": "2026-05-06"
+  },
+  {
+   "ticker": "BMNR",
+   "symbol": "BMNRB",
+   "name": "BitMine Immersion Technologies",
+   "firstTrade": "2026-08-05",
+   "perp": "BMNRUSDT",
+   "perpListed": "2026-06-11"
+  },
+  {
+   "ticker": "MRVL",
+   "symbol": "MRVLB",
+   "name": "Marvell Technology",
+   "firstTrade": "2026-07-15",
+   "perp": "MRVLUSDT",
+   "perpListed": "2026-05-15"
+  },
+  {
+   "ticker": "AVGO",
+   "symbol": "AVGOB",
+   "name": "Broadcom",
+   "firstTrade": "2026-07-15",
+   "perp": "AVGOUSDT",
+   "perpListed": "2026-04-20"
+  },
+  {
+   "ticker": "NBIS",
+   "symbol": "NBISB",
+   "name": "Nebius",
+   "firstTrade": "2026-07-07",
+   "perp": "NBISUSDT",
+   "perpListed": "2026-05-26"
+  },
+  {
+   "ticker": "BABA",
+   "symbol": "BABAB",
+   "name": "Alibaba",
+   "firstTrade": "2026-07-15",
+   "perp": "BABAUSDT",
+   "perpListed": "2026-04-20"
+  },
+  {
+   "ticker": "INTW",
+   "symbol": "INTWB",
+   "name": "GraniteShares 2X Long INTC ETF",
+   "firstTrade": "2026-07-22",
+   "perp": "INTWUSDT",
+   "perpListed": "2026-07-09"
+  },
+  {
+   "ticker": "AAPL",
+   "symbol": "AAPLB",
+   "name": "Apple",
+   "firstTrade": "2026-07-29",
+   "perp": "AAPLUSDT",
+   "perpListed": "2026-04-06"
+  },
+  {
+   "ticker": "MVLL",
+   "symbol": "MVLLB",
+   "name": "GraniteShares 2X Long MRVL ETF",
+   "firstTrade": "2026-07-22",
+   "perp": "MVLLUSDT",
+   "perpListed": "2026-06-29"
+  },
+  {
+   "ticker": "DRAM",
+   "symbol": "DRAMB",
+   "name": "Roundhill Memory ETF",
+   "firstTrade": "2026-07-07",
+   "perp": "DRAMUSDT",
+   "perpListed": "2026-05-18"
+  },
+  {
+   "ticker": "SPY",
+   "symbol": "SPYB",
+   "name": "SPY",
+   "firstTrade": "2026-07-07",
+   "perp": "SPYUSDT",
+   "perpListed": "2026-04-06"
+  },
+  {
+   "ticker": "LITE",
+   "symbol": "LITEB",
+   "name": "Lumentum",
+   "firstTrade": "2026-06-30",
+   "perp": "LITEUSDT",
+   "perpListed": "2026-05-15"
+  },
+  {
+   "ticker": "MUU",
+   "symbol": "MUUB",
+   "name": "Direxion MU Bull 2X ETF",
+   "firstTrade": "2026-07-22",
+   "perp": "MUUUSDT",
+   "perpListed": "2026-07-16"
+  },
+  {
+   "ticker": "AAOI",
+   "symbol": "AAOIB",
+   "name": "Applied Optoelectronics",
+   "firstTrade": "2026-07-15",
+   "perp": "AAOIUSDT",
+   "perpListed": "2026-06-08"
+  },
+  {
+   "ticker": "AMZN",
+   "symbol": "AMZNB",
+   "name": "Amazon",
+   "firstTrade": "2026-07-29",
+   "perp": "AMZNUSDT",
+   "perpListed": "2026-02-09"
+  },
+  {
+   "ticker": "EWY",
+   "symbol": "EWYB",
+   "name": "iShares MSCI South Korea ETF",
+   "firstTrade": "2026-06-23",
+   "perp": "EWYUSDT",
+   "perpListed": "2026-03-16"
+  },
+  {
+   "ticker": "HOOD",
+   "symbol": "HOODB",
+   "name": "Robinhood",
+   "firstTrade": "2026-07-15",
+   "perp": "HOODUSDT",
+   "perpListed": "2026-02-02"
+  },
+  {
+   "ticker": "META",
+   "symbol": "METAB",
+   "name": "Meta",
+   "firstTrade": "2026-06-30",
+   "perp": "METAUSDT",
+   "perpListed": "2026-03-26"
+  },
+  {
+   "ticker": "TSM",
+   "symbol": "TSMB",
+   "name": "TSMC",
+   "firstTrade": "2026-07-15",
+   "perp": "TSMUSDT",
+   "perpListed": "2026-04-06"
+  },
+  {
+   "ticker": "MRNA",
+   "symbol": "MRNAB",
+   "name": "Moderna",
+   "firstTrade": "2026-09-02",
+   "perp": "MRNAUSDT",
+   "perpListed": "2026-08-25"
+  },
+  {
+   "ticker": "RKLB",
+   "symbol": "RKLBB",
+   "name": "Rocket Lab",
+   "firstTrade": "2026-07-15",
+   "perp": "RKLBUSDT",
+   "perpListed": "2026-05-18"
+  },
+  {
+   "ticker": "COIN",
+   "symbol": "COINB",
+   "name": "Coinbase",
+   "firstTrade": "2026-07-07",
+   "perp": "COINUSDT",
+   "perpListed": "2026-02-09"
+  },
+  {
+   "ticker": "MSFT",
+   "symbol": "MSFTB",
+   "name": "Microsoft",
+   "firstTrade": "2026-06-30",
+   "perp": "MSFTUSDT",
+   "perpListed": "2026-04-20"
+  },
+  {
+   "ticker": "SECZ",
+   "symbol": "SECZB",
+   "name": "Securitize",
+   "firstTrade": "2026-10-07",
+   "perp": "SECZUSDT",
+   "perpListed": "2026-09-29"
+  },
+  {
+   "ticker": "AXTI",
+   "symbol": "AXTIB",
+   "name": "AXT",
+   "firstTrade": "2026-07-22",
+   "perp": "AXTIUSDT",
+   "perpListed": "2026-06-08"
+  },
+  {
+   "ticker": "ASTS",
+   "symbol": "ASTSB",
+   "name": "AST SpaceMobile",
+   "firstTrade": "2026-08-05",
+   "perp": "ASTSUSDT",
+   "perpListed": "2026-06-01"
+  },
+  {
+   "ticker": "ORCL",
+   "symbol": "ORCLB",
+   "name": "Oracle",
+   "firstTrade": "2026-07-22",
+   "perp": "ORCLUSDT",
+   "perpListed": "2026-05-15"
+  },
+  {
+   "ticker": "KSTR",
+   "symbol": "KSTRB",
+   "name": "KraneShares STAR Market 50 ETF",
+   "firstTrade": "2026-10-21",
+   "perp": "KSTRUSDT",
+   "perpListed": "2026-07-02"
+  },
+  {
+   "ticker": "CBRS",
+   "symbol": "CBRSB",
+   "name": "Cerebras",
+   "firstTrade": "2026-07-07",
+   "perp": "CBRSUSDT",
+   "perpListed": "2026-05-19"
+  },
+  {
+   "ticker": "IBM",
+   "symbol": "IBMB",
+   "name": "IBM",
+   "firstTrade": "2026-07-15",
+   "perp": "IBMUSDT",
+   "perpListed": "2026-06-03"
+  },
+  {
+   "ticker": "QCOM",
+   "symbol": "QCOMB",
+   "name": "Qualcomm",
+   "firstTrade": "2026-07-07",
+   "perp": "QCOMUSDT",
+   "perpListed": "2026-05-06"
+  },
+  {
+   "ticker": "COHR",
+   "symbol": "COHRB",
+   "name": "Coherent",
+   "firstTrade": "2026-08-05",
+   "perp": "COHRUSDT",
+   "perpListed": "2026-05-26"
+  },
+  {
+   "ticker": "IREN",
+   "symbol": "IRENB",
+   "name": "IREN Limited",
+   "firstTrade": "2026-08-05",
+   "perp": "IRENUSDT",
+   "perpListed": "2026-06-03"
+  },
+  {
+   "ticker": "SHAZ",
+   "symbol": "SHAZB",
+   "name": "SharonAI",
+   "firstTrade": "2026-09-30",
+   "perp": "SHAZUSDT",
+   "perpListed": "2026-07-21"
+  },
+  {
+   "ticker": "CRWV",
+   "symbol": "CRWVB",
+   "name": "CoreWeave",
+   "firstTrade": "2026-07-22",
+   "perp": "CRWVUSDT",
+   "perpListed": "2026-05-18"
+  },
+  {
+   "ticker": "AGPU",
+   "symbol": "AGPUB",
+   "name": "Axe Compute",
+   "firstTrade": "2026-09-23",
+   "perp": "AGPUUSDT",
+   "perpListed": "2026-09-18"
+  },
+  {
+   "ticker": "CYPH",
+   "symbol": "CYPHB",
+   "name": "Cypherpunk Technologies",
+   "firstTrade": "2026-09-23",
+   "perp": "CYPHUSDT",
+   "perpListed": "2026-09-18"
+  },
+  {
+   "ticker": "HIMS",
+   "symbol": "HIMSB",
+   "name": "Hims & Hers",
+   "firstTrade": "2026-09-09",
+   "perp": "HIMSUSDT",
+   "perpListed": "2026-06-09"
+  },
+  {
+   "ticker": "ARM",
+   "symbol": "ARMB",
+   "name": "ARM",
+   "firstTrade": "2026-07-15",
+   "perp": "ARMUSDT",
+   "perpListed": "2026-05-26"
+  },
+  {
+   "ticker": "USAR",
+   "symbol": "USARB",
+   "name": "USA Rare Earth",
+   "firstTrade": "2026-08-05",
+   "perp": "USARUSDT",
+   "perpListed": "2026-05-06"
+  },
+  {
+   "ticker": "PLTR",
+   "symbol": "PLTRB",
+   "name": "Palantir",
+   "firstTrade": "2026-06-30",
+   "perp": "PLTRUSDT",
+   "perpListed": "2026-02-09"
+  },
+  {
+   "ticker": "PDD",
+   "symbol": "PDDB",
+   "name": "PDD Holdings",
+   "firstTrade": "2026-09-30",
+   "perp": "PDDUSDT",
+   "perpListed": "2026-08-28"
+  },
+  {
+   "ticker": "SMH",
+   "symbol": "SMHB",
+   "name": "VanEck Semiconductor ETF",
+   "firstTrade": "2026-07-29",
+   "perp": "SMHUSDT",
+   "perpListed": "2026-07-29"
+  },
+  {
+   "ticker": "GLW",
+   "symbol": "GLWB",
+   "name": "Corning",
+   "firstTrade": "2026-07-07",
+   "perp": "GLWUSDT",
+   "perpListed": "2026-06-11"
+  },
+  {
+   "ticker": "SQQQ",
+   "symbol": "SQQQB",
+   "name": "ProShares UltraPro Short QQQ",
+   "firstTrade": "2026-09-02",
+   "perp": "SQQQUSDT",
+   "perpListed": "2026-06-29"
+  },
+  {
+   "ticker": "WDC",
+   "symbol": "WDCB",
+   "name": "Western Digital",
+   "firstTrade": "2026-07-07",
+   "perp": "WDCUSDT",
+   "perpListed": "2026-05-26"
+  },
+  {
+   "ticker": "FLNC",
+   "symbol": "FLNCB",
+   "name": "Fluence Energy",
+   "firstTrade": "2026-07-29",
+   "perp": "FLNCUSDT",
+   "perpListed": "2026-05-18"
+  },
+  {
+   "ticker": "CRDO",
+   "symbol": "CRDOB",
+   "name": "Credo Technology",
+   "firstTrade": "2026-08-05",
+   "perp": "CRDOUSDT",
+   "perpListed": "2026-06-08"
+  },
+  {
+   "ticker": "DJT",
+   "symbol": "DJTB",
+   "name": "Trump Media & Technology Group",
+   "firstTrade": "2026-08-26",
+   "perp": "DJTUSDT",
+   "perpListed": "2026-08-25"
+  },
+  {
+   "ticker": "ASML",
+   "symbol": "ASMLB",
+   "name": "ASML",
+   "firstTrade": "2026-08-05",
+   "perp": "ASMLUSDT",
+   "perpListed": "2026-06-11"
+  },
+  {
+   "ticker": "DELL",
+   "symbol": "DELLB",
+   "name": "Dell",
+   "firstTrade": "2026-07-29",
+   "perp": "DELLUSDT",
+   "perpListed": "2026-06-03"
+  },
+  {
+   "ticker": "UVXY",
+   "symbol": "UVXYB",
+   "name": "ProShares Ultra VIX Short-Term Futures ETF",
+   "firstTrade": "2026-10-14",
+   "perp": "UVXYUSDT",
+   "perpListed": "2026-06-11"
+  },
+  {
+   "ticker": "APP",
+   "symbol": "APPB",
+   "name": "Applovin Corp",
+   "firstTrade": "2026-10-28",
+   "perp": "APPUSDT",
+   "perpListed": "2026-07-10"
+  },
+  {
+   "ticker": "SKUU",
+   "symbol": "SKUUB",
+   "name": "GraniteShares 2x Long SK Hynix Daily ETF",
+   "firstTrade": "2026-10-28",
+   "perp": "SKUUUSDT",
+   "perpListed": "2026-08-25"
+  },
+  {
+   "ticker": "STX",
+   "symbol": "STXB",
+   "name": "Seagate",
+   "firstTrade": "2026-09-02",
+   "perp": null,
+   "perpListed": null
+  },
+  {
+   "ticker": "AMAT",
+   "symbol": "AMATB",
+   "name": "Applied Materials",
+   "firstTrade": "2026-07-29",
+   "perp": "AMATUSDT",
+   "perpListed": "2026-06-08"
+  },
+  {
+   "ticker": "ALAB",
+   "symbol": "ALABB",
+   "name": "Astera Labs",
+   "firstTrade": "2026-08-05",
+   "perp": "ALABUSDT",
+   "perpListed": "2026-06-22"
+  },
+  {
+   "ticker": "FWDI",
+   "symbol": "FWDIB",
+   "name": "Forward Industries",
+   "firstTrade": "2026-09-30",
+   "perp": "FWDIUSDT",
+   "perpListed": "2026-07-09"
+  },
+  {
+   "ticker": "SKDD",
+   "symbol": "SKDDB",
+   "name": "GraniteShares 2x Short SK Hynix Daily ETF",
+   "firstTrade": "2026-10-28",
+   "perp": "SKDDUSDT",
+   "perpListed": "2026-08-25"
+  },
+  {
+   "ticker": "QNT",
+   "symbol": "QNTB",
+   "name": "Quantinuum",
+   "firstTrade": "2026-07-22",
+   "perp": null,
+   "perpListed": null
+  },
+  {
+   "ticker": "NFLX",
+   "symbol": "NFLXB",
+   "name": "Netflix",
+   "firstTrade": "2026-08-05",
+   "perp": "NFLXUSDT",
+   "perpListed": "2026-06-09"
+  },
+  {
+   "ticker": "NOK",
+   "symbol": "NOKB",
+   "name": "Nokia",
+   "firstTrade": "2026-07-15",
+   "perp": "NOKUSDT",
+   "perpListed": "2026-06-01"
+  },
+  {
+   "ticker": "ADBE",
+   "symbol": "ADBEB",
+   "name": "Adobe",
+   "firstTrade": "2026-09-30",
+   "perp": "ADBEUSDT",
+   "perpListed": "2026-06-11"
+  },
+  {
+   "ticker": "PENG",
+   "symbol": "PENGB",
+   "name": "Penguin Solutions",
+   "firstTrade": "2026-10-14",
+   "perp": "PENGUSDT",
+   "perpListed": "2026-07-21"
+  },
+  {
+   "ticker": "CRWD",
+   "symbol": "CRWDB",
+   "name": "CrowdStrike",
+   "firstTrade": "2026-09-02",
+   "perp": "CRWDUSDT",
+   "perpListed": "2026-06-08"
+  },
+  {
+   "ticker": "GS",
+   "symbol": "GSB",
+   "name": "Goldman Sachs",
+   "firstTrade": "2026-07-29",
+   "perp": "GSUSDT",
+   "perpListed": "2026-07-29"
+  },
+  {
+   "ticker": "VST",
+   "symbol": "VSTB",
+   "name": "Vistra Corp",
+   "firstTrade": "2026-10-21",
+   "perp": "VSTUSDT",
+   "perpListed": "2026-08-17"
+  },
+  {
+   "ticker": "GPRO",
+   "symbol": "GPROB",
+   "name": "GoPro",
+   "firstTrade": "2026-09-16",
+   "perp": "GPROUSDT",
+   "perpListed": "2026-09-03"
+  },
+  {
+   "ticker": "BSP",
+   "symbol": "BSPB",
+   "name": "Bending Spoons",
+   "firstTrade": "2026-10-28",
+   "perp": "BSPUSDT",
+   "perpListed": "2026-07-02"
+  },
+  {
+   "ticker": "SMCI",
+   "symbol": "SMCIB",
+   "name": "Super Micro Computer",
+   "firstTrade": "2026-08-05",
+   "perp": "SMCIUSDT",
+   "perpListed": "2026-06-22"
+  },
+  {
+   "ticker": "LLY",
+   "symbol": "LLYB",
+   "name": "Eli Lilly",
+   "firstTrade": "2026-10-07",
+   "perp": "LLYUSDT",
+   "perpListed": "2026-06-01"
+  },
+  {
+   "ticker": "RDDT",
+   "symbol": "RDDTB",
+   "name": "Reddit",
+   "firstTrade": "2026-09-16",
+   "perp": "RDDTUSDT",
+   "perpListed": "2026-08-06"
+  },
+  {
+   "ticker": "BRKB",
+   "symbol": "BRKBB",
+   "name": "Berkshire Hathaway",
+   "firstTrade": "2026-10-21",
+   "perp": "BRKBUSDT",
+   "perpListed": "2026-05-18"
+  },
+  {
+   "ticker": "HPE",
+   "symbol": "HPEB",
+   "name": "Hewlett Packard",
+   "firstTrade": "2026-09-30",
+   "perp": "HPEUSDT",
+   "perpListed": "2026-06-08"
+  },
+  {
+   "ticker": "BOT",
+   "symbol": "BOTB",
+   "name": "RoboStrategy Inc",
+   "firstTrade": "2026-10-21",
+   "perp": "BOTUSDT",
+   "perpListed": "2026-07-09"
+  },
+  {
+   "ticker": "BB",
+   "symbol": "BBB",
+   "name": "Blackberry",
+   "firstTrade": "2026-10-14",
+   "perp": null,
+   "perpListed": null
+  },
+  {
+   "ticker": "USDE",
+   "symbol": "USDEB",
+   "name": "StablecoinX",
+   "firstTrade": "2026-10-07",
+   "perp": null,
+   "perpListed": null
+  },
+  {
+   "ticker": "GME",
+   "symbol": "GMEB",
+   "name": "GameStop",
+   "firstTrade": "2026-08-12",
+   "perp": "GMEUSDT",
+   "perpListed": "2026-06-10"
+  },
+  {
+   "ticker": "CRM",
+   "symbol": "CRMB",
+   "name": "Salesforce",
+   "firstTrade": "2026-09-09",
+   "perp": "CRMUSDT",
+   "perpListed": "2026-06-03"
+  },
+  {
+   "ticker": "GEV",
+   "symbol": "GEVB",
+   "name": "GE Vernova Inc",
+   "firstTrade": "2026-10-28",
+   "perp": "GEVUSDT",
+   "perpListed": "2026-07-10"
+  },
+  {
+   "ticker": "PYPL",
+   "symbol": "PYPLB",
+   "name": "Paypal",
+   "firstTrade": "2026-07-29",
+   "perp": "PYPLUSDT",
+   "perpListed": "2026-07-29"
+  },
+  {
+   "ticker": "WEN",
+   "symbol": "WENB",
+   "name": "Wendy's",
+   "firstTrade": "2026-09-30",
+   "perp": "WENUSDT",
+   "perpListed": "2026-07-09"
+  },
+  {
+   "ticker": "TMF",
+   "symbol": "TMFB",
+   "name": "Direxion Daily 20 Year Treasury Bull 3X ETF",
+   "firstTrade": "2026-10-21",
+   "perp": "TMFUSDT",
+   "perpListed": "2026-07-27"
+  },
+  {
+   "ticker": "AMC",
+   "symbol": "AMCB",
+   "name": "AMC Entertainment Holdings",
+   "firstTrade": "2026-09-23",
+   "perp": "AMCUSDT",
+   "perpListed": "2026-09-18"
+  },
+  {
+   "ticker": "MDB",
+   "symbol": "MDBB",
+   "name": "Mongodb",
+   "firstTrade": "2026-10-14",
+   "perp": "MDBUSDT",
+   "perpListed": "2026-09-02"
+  },
+  {
+   "ticker": "ZM",
+   "symbol": "ZMB",
+   "name": "Zoom",
+   "firstTrade": "2026-09-30",
+   "perp": "ZMUSDT",
+   "perpListed": "2026-06-10"
+  },
+  {
+   "ticker": "JPM",
+   "symbol": "JPMB",
+   "name": "JPMorgan Chase",
+   "firstTrade": "2026-10-07",
+   "perp": "JPMUSDT",
+   "perpListed": "2026-05-18"
+  }
+ ]
+}

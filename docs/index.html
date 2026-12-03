@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bstocks-symbol-map — 105 Tokenized US Stocks (bStocks) &amp; Perpetual Ticker Dataset</title>
+  <meta name="description" content="Open-source JSON dataset and JavaScript lookup library mapping 105 tokenized US equities (NVDAB, TSLAB, QQQB, SPYB) to US tickers and perpetual symbols.">
+  <style>
+    :root { --bg: #faf7f1; --sheet: #fff; --ink: #002147; --text: #28323f; --muted: #626a77; --line: #e5ded0; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 48rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+    h1, h2 { color: var(--ink); line-height: 1.3; }
+    h1 { margin: 0 0 .75rem; font-size: 2rem; }
+    h2 { margin: 2.25rem 0 .75rem; font-size: 1.35rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+    pre { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.25rem; overflow-x: auto; font-size: .9rem; line-height: 1.55; }
+    a { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+    .meta { color: var(--muted); margin: 0 0 1.5rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1rem 1.25rem; background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>bstocks-symbol-map</h1>
+    <p class="meta">Zero-dependency JSON dataset and JavaScript lookup module mapping 105 tokenized US equities (bStocks) to underlying US stock tickers and perpetual contract symbols.</p>
+    <div class="links">
+      <a href="https://github.com/dalangdalang934/bstocks-symbol-map">GitHub Repository</a>
+      <a href="https://holdwins.com/en/stock-lookup/">Interactive Symbol Lookup (EN)</a>
+      <a href="https://holdwins.com/stock-lookup/">币安美股代码查询（中文）</a>
+      <a href="https://holdwins.com/en/guides/binance-tokenized-stocks-safety/">Full 105-Pair Reference</a>
+    </div>
+    <h2>US Equity Ticker vs bStocks vs Perpetuals</h2>
+    <p>Maps underlying tickers such as <code>NVDA</code>, <code>TSLA</code>, <code>AAPL</code>, <code>QQQ</code>, <code>SPY</code>, and <code>SPCX</code> to spot tokenized pairs (<code>NVDAB</code>, <code>QQQB</code>) and perpetual symbols (<code>NVDAUSDT</code>), keeping brokerage shares, tokenized securities, and leveraged derivatives clearly distinguished.</p>
+    <pre><code>import { lookupStockSymbol } from 'bstocks-symbol-map';
+console.log(lookupStockSymbol('NVDA'));</code></pre>
+    <h2>Related Guides &amp; Market Tools</h2>
+    <ul>
+      <li><a href="https://holdwins.com/en/stock-lookup/">Stock Symbol Lookup (EN)</a> · <a href="https://holdwins.com/stock-lookup/">中文查询工具</a></li>
+      <li><a href="https://holdwins.com/en/guides/how-to-buy-us-stocks/">Buying US Stocks &amp; ETFs: Routes Compared</a> · <a href="https://holdwins.com/guides/how-to-buy-us-stocks/">中国散户怎么买美股</a></li>
+      <li><a href="https://holdwins.com/guides/how-to-buy-nvidia-nvda/">怎么买英伟达（NVDA）股票</a> · <a href="https://holdwins.com/guides/how-to-buy-nasdaq-qqq/">怎么买纳斯达克 100 指数（QQQ）</a> · <a href="https://holdwins.com/guides/how-to-buy-sp500-spy/">标普 500（SPY）</a></li>
+      <li><a href="https://holdwins.com/en/guides/rwa-tokenized-stocks-contracts/">HIP-3 On-Chain Stock Perps vs bStocks</a></li>
+    </ul>
+    <p class="meta">MIT License · Maintained by <a href="https://holdwins.com/">HoldWins</a></p>
+  </main>
+</body>
+</html>
