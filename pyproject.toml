@@ -1,0 +1,44 @@
+[project]
+name = "bstocks-symbol-map"
+version = "1.0.0"
+description = "Zero-dependency dataset and lookup library mapping 105 US stock & ETF tickers (NVDA, TSLA, QQQ, SPY, AAPL) to Binance bStocks spot pairs and USDⓈ-M perpetual contracts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "HoldWins", email = "ops@holdwins.com" }
+]
+keywords = [
+  "tokenized-stocks",
+  "bstocks",
+  "binance",
+  "rwa",
+  "nvda",
+  "qqq",
+  "stock-tickers"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Typing :: Typed"
+]
+
+[project.scripts]
+bstocks-lookup = "bstocks_symbol_map.cli:main"
+
+[project.urls]
+Homepage = "https://holdwins.com/en/stock-lookup/"
+"Live Stock Symbol Lookup (EN)" = "https://holdwins.com/en/stock-lookup/"
+"币安美股代码查询 (中文)" = "https://holdwins.com/stock-lookup/"
+"Tokenized US Stocks Guide" = "https://holdwins.com/en/guides/how-to-buy-us-stocks/"
+Documentation = "https://dalangdalang934.github.io/bstocks-symbol-map/"
+Repository = "https://github.com/dalangdalang934/bstocks-symbol-map"
+
+[build-system]
+requires = ["uv_build>=0.9.0,<0.12.0"]
+build-backend = "uv_build"

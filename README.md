@@ -1,9 +1,24 @@
 # bstocks-symbol-map
 
-Zero-dependency JSON dataset and ESM lookup utility mapping **105 tokenized US equities (`bStocks`)** to their underlying US stock/ETF tickers (`NVDA`, `TSLA`, `AAPL`, `MSFT`, `GOOGL`, `AMZN`, `QQQ`, `SPY`, `SPCX`, `CRWV`, etc.), spot pair symbols (`<TICKER>B`), first trading dates, and matching USDT-margined perpetual contract symbols (`<TICKER>USDT`).
+Zero-dependency **Python** & **JavaScript (ESM)** dataset + CLI mapping **105 tokenized US equities (`bStocks`)** to their underlying US stock/ETF tickers (`NVDA`, `TSLA`, `AAPL`, `MSFT`, `GOOGL`, `AMZN`, `QQQ`, `SPY`, `SPCX`, `CRWV`, etc.), spot pair symbols (`<TICKER>B`), first trading dates, and matching USDT-margined perpetual contract symbols (`<TICKER>USDT`).
 
 - **Interactive Web Lookup (6 Languages)**: [Tokenized US Stock Symbol Lookup (`holdwins.com/en/stock-lookup/`)](https://holdwins.com/en/stock-lookup/) · [美股代币代码查询 (`holdwins.com/stock-lookup/`)](https://holdwins.com/stock-lookup/)
 - **Full Reference Table & Product Structure**: [bStocks Pairs, Issuer Structure & Investor Rights](https://holdwins.com/en/guides/binance-tokenized-stocks-safety/) · [中文版完整代码表](https://holdwins.com/guides/binance-tokenized-stocks-safety/)
+
+---
+
+## Python Installation & Quick Start
+
+```bash
+pip install bstocks-symbol-map
+bstocks-lookup NVDA
+```
+
+```python
+from bstocks_symbol_map import lookup_stock_symbol
+
+print(lookup_stock_symbol("NVDA"))
+```
 
 ---
 
