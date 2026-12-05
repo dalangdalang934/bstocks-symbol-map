@@ -51,3 +51,20 @@ console.log(searchStockSymbols('etf').length);
 ## License
 
 MIT © [HoldWins](https://holdwins.com)
+
+---
+
+## Go Module Installation (`pkg.go.dev`)
+
+```bash
+go get github.com/dalangdalang934/bstocks-symbol-map@latest
+```
+
+```go
+import "bstocks" // github.com/dalangdalang934/bstocks-symbol-map
+
+nvda, ok := bstocks.Lookup("NVDA")
+```
+
+- **Go Module (`pkg.go.dev`)**: [https://pkg.go.dev/github.com/dalangdalang934/bstocks-symbol-map](https://pkg.go.dev/github.com/dalangdalang934/bstocks-symbol-map)
+- **Ticker Deep Dives**: [How to Buy Tokenized US Stocks (EN)](https://holdwins.com/en/guides/how-to-buy-us-stocks/) · [NVIDIA (NVDA)](https://holdwins.com/guides/how-to-buy-nvidia-nvda/) · [Nasdaq-100 (QQQ)](https://holdwins.com/guides/how-to-buy-nasdaq-qqq/) · [Tesla (TSLA)](https://holdwins.com/en/guides/how-to-buy-tesla-tsla/) · [Apple (AAPL)](https://holdwins.com/en/guides/how-to-buy-apple-aapl/)

@@ -1,6 +1,6 @@
 [project]
 name = "bstocks-symbol-map"
-version = "1.0.0"
+version = "1.1.0"
 description = "Zero-dependency dataset and lookup library mapping 105 US stock & ETF tickers (NVDA, TSLA, QQQ, SPY, AAPL) to Binance bStocks spot pairs and USDⓈ-M perpetual contracts."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -32,6 +32,7 @@ classifiers = [
 bstocks-lookup = "bstocks_symbol_map.cli:main"
 
 [project.urls]
+"Go Reference (pkg.go.dev)" = "https://pkg.go.dev/github.com/dalangdalang934/bstocks-symbol-map"
 Homepage = "https://holdwins.com/en/stock-lookup/"
 "Live Stock Symbol Lookup (EN)" = "https://holdwins.com/en/stock-lookup/"
 "币安美股代码查询 (中文)" = "https://holdwins.com/stock-lookup/"
