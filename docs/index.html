@@ -24,17 +24,20 @@
     <p class="meta">Zero-dependency JSON dataset and JavaScript lookup module mapping 105 tokenized US equities (bStocks) to underlying US stock tickers and perpetual contract symbols.</p>
     <div class="links">
       <a href="https://github.com/dalangdalang934/bstocks-symbol-map">GitHub Repository</a>
+      <a href="https://holdwins.com/en/stock-price/">Live US Stock Prices (EN)</a>
+      <a href="https://holdwins.com/stock-price/">热门美股实时价格（中文）</a>
       <a href="https://holdwins.com/en/stock-lookup/">Interactive Symbol Lookup (EN)</a>
       <a href="https://holdwins.com/stock-lookup/">币安美股代码查询（中文）</a>
-      <a href="https://holdwins.com/en/guides/binance-tokenized-stocks-safety/">Full 105-Pair Reference</a>
     </div>
     <h2>US Equity Ticker vs bStocks vs Perpetuals</h2>
     <p>Maps underlying tickers such as <code>NVDA</code>, <code>TSLA</code>, <code>AAPL</code>, <code>QQQ</code>, <code>SPY</code>, and <code>SPCX</code> to spot tokenized pairs (<code>NVDAB</code>, <code>QQQB</code>) and perpetual symbols (<code>NVDAUSDT</code>), keeping brokerage shares, tokenized securities, and leveraged derivatives clearly distinguished.</p>
     <pre><code>import { lookupStockSymbol } from 'bstocks-symbol-map';
 console.log(lookupStockSymbol('NVDA'));</code></pre>
-    <h2>Related Guides &amp; Market Tools</h2>
+    <h2>Live 24/7 Quotes, Calculators &amp; Buying Guides</h2>
     <ul>
-      <li><a href="https://holdwins.com/en/stock-lookup/">Stock Symbol Lookup (EN)</a> · <a href="https://holdwins.com/stock-lookup/">中文查询工具</a></li>
+      <li>Live Stock &amp; Fractional Calculators (EN): <a href="https://holdwins.com/en/stock-price/">Hub</a> · <a href="https://holdwins.com/en/stock-price/nvda/">NVDA</a> · <a href="https://holdwins.com/en/stock-price/tsla/">TSLA</a> · <a href="https://holdwins.com/en/stock-price/aapl/">AAPL</a> · <a href="https://holdwins.com/en/stock-price/msft/">MSFT</a> · <a href="https://holdwins.com/en/stock-price/googl/">GOOGL</a> · <a href="https://holdwins.com/en/stock-price/amzn/">AMZN</a> · <a href="https://holdwins.com/en/stock-price/meta/">META</a> · <a href="https://holdwins.com/en/stock-price/tsm/">TSM</a> · <a href="https://holdwins.com/en/stock-price/amd/">AMD</a> · <a href="https://holdwins.com/en/stock-price/spcx/">SPCX</a> · <a href="https://holdwins.com/en/stock-price/baba/">BABA</a> · <a href="https://holdwins.com/en/stock-price/pdd/">PDD</a> · <a href="https://holdwins.com/en/stock-price/mstr/">MSTR</a> · <a href="https://holdwins.com/en/stock-price/coin/">COIN</a> · <a href="https://holdwins.com/en/stock-price/qqq/">QQQ</a> · <a href="https://holdwins.com/en/stock-price/spy/">SPY</a></li>
+      <li>中文实时美股价格与人民币碎股换算：<a href="https://holdwins.com/stock-price/">总表</a> · <a href="https://holdwins.com/stock-price/nvda/">英伟达 NVDA</a> · <a href="https://holdwins.com/stock-price/tsla/">特斯拉 TSLA</a> · <a href="https://holdwins.com/stock-price/aapl/">苹果 AAPL</a> · <a href="https://holdwins.com/stock-price/msft/">微软 MSFT</a> · <a href="https://holdwins.com/stock-price/googl/">谷歌 GOOGL</a> · <a href="https://holdwins.com/stock-price/amzn/">亚马逊 AMZN</a> · <a href="https://holdwins.com/stock-price/meta/">Meta</a> · <a href="https://holdwins.com/stock-price/tsm/">台积电 TSM</a> · <a href="https://holdwins.com/stock-price/amd/">AMD</a> · <a href="https://holdwins.com/stock-price/spcx/">SpaceX SPCX</a> · <a href="https://holdwins.com/stock-price/baba/">阿里巴巴 BABA</a> · <a href="https://holdwins.com/stock-price/pdd/">拼多多 PDD</a> · <a href="https://holdwins.com/stock-price/mstr/">微策略 MSTR</a> · <a href="https://holdwins.com/stock-price/coin/">Coinbase COIN</a> · <a href="https://holdwins.com/stock-price/qqq/">纳指 QQQ</a> · <a href="https://holdwins.com/stock-price/spy/">标普 SPY</a></li>
+      <li><a href="https://holdwins.com/en/stock-lookup/">Stock Symbol Lookup (EN)</a> · <a href="https://holdwins.com/stock-lookup/">中文查询工具</a> · <a href="https://holdwins.com/en/guides/binance-tokenized-stocks-safety/">Full 105-Pair Reference</a></li>
       <li><a href="https://holdwins.com/en/guides/how-to-buy-us-stocks/">Buying US Stocks &amp; ETFs: Routes Compared</a> · <a href="https://holdwins.com/guides/how-to-buy-us-stocks/">中国散户怎么买美股</a></li>
       <li><a href="https://holdwins.com/guides/how-to-buy-nvidia-nvda/">怎么买英伟达（NVDA）股票</a> · <a href="https://holdwins.com/guides/how-to-buy-nasdaq-qqq/">怎么买纳斯达克 100 指数（QQQ）</a> · <a href="https://holdwins.com/guides/how-to-buy-sp500-spy/">标普 500（SPY）</a></li>
       <li><a href="https://holdwins.com/en/guides/rwa-tokenized-stocks-contracts/">HIP-3 On-Chain Stock Perps vs bStocks</a></li>
