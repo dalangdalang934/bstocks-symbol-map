@@ -1,0 +1,41 @@
+{
+  "title": "bstocks-symbol-map v1.1.1: Structured Dataset Mapping 105 Tokenized US Equities & Leveraged ETFs to 24/7 Perpetual Symbols",
+  "upload_type": "software",
+  "description": "<p>Open MIT dataset and zero-dependency lookup package mapping 105 tokenized US equities and ETFs (NVDA, TSLA, AAPL, MSFT, TSM, ASML, SPCX, QQQ, SPY, SOXL, TQQQ) across regulated tickers, tokenized spot symbols, and 24/7 USDT-margined equity perpetual contracts.</p><p><strong>Live 24/7 Equity Quote &amp; Session Tools:</strong></p><ul><li><a href=\"https://holdwins.com/en/stock-lookup/\">Live bStocks Symbol &amp; 24/7 Quote Lookup (EN)</a> · <a href=\"https://holdwins.com/stock-lookup/\">美股代币代码查询</a></li><li><a href=\"https://holdwins.com/en/stock-price/\">All 101 Tokenized US Stock Live Price Calculators</a> · <a href=\"https://holdwins.com/zh-tw/stock-price/tsm/\">台積電 ADR (TSM) 換算台股 2330</a></li><li><a href=\"https://holdwins.com/en/us-market-hours/\">NYSE &amp; Nasdaq Live Session Countdown &amp; Holiday Schedule</a></li></ul>",
+  "creators": [
+    {
+      "name": "HoldWins Quant Engineering"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "tokenized equities",
+    "US stocks",
+    "RWA",
+    "perpetual contracts",
+    "financial dataset",
+    "NVDA"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://holdwins.com/en/stock-lookup/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/en/stock-price/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/zh-tw/stock-price/tsm/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/en/us-market-hours/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://www.npmjs.com/package/bstocks-symbol-map",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
